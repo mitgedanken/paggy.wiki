@@ -8,7 +8,7 @@ paggy knows different types of packages.
 Some a used locally, only. Like frameworks.
 Some a used globally, only. Like development related CLI tools.
 
-paggy copy the fetched package to a global accessable folder for the current user by default.
+paggy copies the fetched package to a global accessable folder for the current user by default.
 So, you do'nt need something like ```paggy --global```
 
 ## Installing a package ##
