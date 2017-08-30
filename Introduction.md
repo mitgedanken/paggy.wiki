@@ -86,8 +86,7 @@ Where __@__ means use version and __2.9__ the required version.
 paggy supports wild-cards.
 * ```@2.*``` or ```@+2``` any minor version greater than or equal to 2.0 but.
 * ```@*``` or ```@+``` any version, but no alpha or beta.
-* ```@*-alpha``` or ```@alpha``` any alpha version but no beta.
-* ```@*-beta``` or ```@beta``` any beta version but no alpha.
+* ```@*-dev``` or ```@dev``` or ```@develop``` any development version.
 * ```@*-rc``` or ```@rc``` any release candidate.
 
 * any minor version grater-than 2.9 ```@>2.9```.
